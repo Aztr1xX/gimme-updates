@@ -1,13 +1,13 @@
 {
- "version": "0.1.7",
+ "version": "0.1.8",
  "shell": 1,
- "file": "game-0.1.7.pack",
- "size": 6596087,
- "sha256": "a1dfdc044f12b04451350034fca82b24933ea6e3a9f30ff0f8f39575bd51a104",
+ "file": "game-0.1.8.pack",
+ "size": 6599896,
+ "sha256": "7d869d35a66b245f81ade189f9a191df4bdcdec807ecc6512de25f589723afbb",
  "notes": [
-  "Direct multiplayer handles early connection messages and brief stalls. Shots can travel through the relay while a direct path recovers.",
-  "The connection check now explains when no direct addresses are available. Mixed matches show direct and relayed player counts.",
-  "New solo players can try one swing before three holes. The full tutorial is still available.",
-  "Look for Relaxed, Standard, Expert and custom aids in Settings. Restore the selected aids without changing your swing controls."
+  "Finish online matches before installing. Everyone needs this update to play together.",
+  "New landing options, pin placements and a terraced green. Select a hole map for a route tip.",
+  "Open Records and choose a course to play the holes left on your birdie card.",
+  "Track your career rival on the leaderboard and compare your season results."
  ]
 }
