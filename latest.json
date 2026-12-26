@@ -1,0 +1,12 @@
+{
+ "version": "0.1.2",
+ "shell": 1,
+ "file": "game-0.1.2.pack",
+ "size": 6440521,
+ "sha256": "14a28c41476a76dc0f9c798874e3942cf4c897c10a620c9a8821947905ae1846",
+ "notes": [
+  "Real recorded sounds.",
+  "Smoother loading and a finer picture on Ultra.",
+  "The update button."
+ ]
+}
