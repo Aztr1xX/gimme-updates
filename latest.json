@@ -1,13 +1,13 @@
 {
- "version": "0.1.6",
+ "version": "0.1.7",
  "shell": 1,
- "file": "game-0.1.6.pack",
- "size": 6595548,
- "sha256": "583c835a15c7eacae67c031b97ed25a44d3a67d6eb2fffe58e9f39202aec4ca8",
+ "file": "game-0.1.7.pack",
+ "size": 6596087,
+ "sha256": "a1dfdc044f12b04451350034fca82b24933ea6e3a9f30ff0f8f39575bd51a104",
  "notes": [
-  "Finish online matches before updating. Everyone in a room should use the same version.",
-  "Cart passengers now follow the seat after the driver moves. Smoother shot trails and slow replays.",
-  "See far-bank distances over water. Safer club advice on Canyon Run and a revised first pin on Rattler.",
-  "Compare putts holed and distance left. Return to the same club card and find your next target in Records."
+  "Direct multiplayer handles early connection messages and brief stalls. Shots can travel through the relay while a direct path recovers.",
+  "The connection check now explains when no direct addresses are available. Mixed matches show direct and relayed player counts.",
+  "New solo players can try one swing before three holes. The full tutorial is still available.",
+  "Look for Relaxed, Standard, Expert and custom aids in Settings. Restore the selected aids without changing your swing controls."
  ]
 }
