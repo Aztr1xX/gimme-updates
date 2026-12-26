@@ -1,10 +1,13 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "shell": 1,
- "file": "game-0.1.4.pack",
- "size": 6589032,
- "sha256": "c27bc69817064f96fc94ac24766aeaa285044f177fd98f8c4a818f5a8a47982f",
+ "file": "game-0.1.5.pack",
+ "size": 6594659,
+ "sha256": "3e4075696a82c422231a83bbc47ac6b33b9e0c8f2365a6c2c4389a24c3509bd9",
  "notes": [
-  "A swing with real skill: the face, the path, the tempo and clean contact all count. New swing display with a tip after each shot, practice swings (P), a new aiming view, and balanced sound volumes."
+  "Finish any online match before updating. Everyone in the room needs this version.",
+  "New Auto view for full shots and putts. Existing players can select Auto in Settings. Clearer distances and a three-hole start for new players.",
+  "Try clubs side by side before unlocking. Compare your recent scores under the same rules.",
+  "See swing help in the room, or agree on Standard together. Updated Pine Hollow tees, bunker contact and fringe advice."
  ]
 }
