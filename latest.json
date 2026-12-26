@@ -1,13 +1,13 @@
 {
- "version": "0.1.5",
+ "version": "0.1.6",
  "shell": 1,
- "file": "game-0.1.5.pack",
- "size": 6594659,
- "sha256": "3e4075696a82c422231a83bbc47ac6b33b9e0c8f2365a6c2c4389a24c3509bd9",
+ "file": "game-0.1.6.pack",
+ "size": 6595548,
+ "sha256": "583c835a15c7eacae67c031b97ed25a44d3a67d6eb2fffe58e9f39202aec4ca8",
  "notes": [
-  "Finish any online match before updating. Everyone in the room needs this version.",
-  "New Auto view for full shots and putts. Existing players can select Auto in Settings. Clearer distances and a three-hole start for new players.",
-  "Try clubs side by side before unlocking. Compare your recent scores under the same rules.",
-  "See swing help in the room, or agree on Standard together. Updated Pine Hollow tees, bunker contact and fringe advice."
+  "Finish online matches before updating. Everyone in a room should use the same version.",
+  "Cart passengers now follow the seat after the driver moves. Smoother shot trails and slow replays.",
+  "See far-bank distances over water. Safer club advice on Canyon Run and a revised first pin on Rattler.",
+  "Compare putts holed and distance left. Return to the same club card and find your next target in Records."
  ]
 }
