@@ -1,11 +1,15 @@
 {
- "version": "0.1.13",
+ "version": "0.1.14",
  "shell": 1,
- "file": "game-0.1.13.pack",
- "size": 6603514,
- "sha256": "5bafe83bc80495f5acc7914a7fa9e924e3ccc9ac98c030c39d7995a83501e9f9",
+ "file": "game-0.1.14.pack",
+ "size": 7237875,
+ "sha256": "d37fa54c1c08fb0a974dd5d9e90d53ae9901813c23a3fc4a1c3450aa84777b9b",
  "notes": [
-  "Stalled match updates can now reach your friends through the relay while Direct recovers.",
-  "Connection checks identify friends using the relay and warn when direct play has no backup."
+  "The ball bounces, checks and rolls more like a real one, and you can add spin by dragging the spot on the ball.",
+  "New aiming: an arc shows height, a gold ring and a close-up show the landing, and the same putting pull always rolls the same distance.",
+  "First person only, one shot at a time, with your friends in sight and new celebrations.",
+  "Real recorded strikes: pure sounds pure, and fat sounds fat.",
+  "Reworked holes and greens on all four courses, and clubs that really differ.",
+  "Everyone in a match needs this version."
  ]
 }
