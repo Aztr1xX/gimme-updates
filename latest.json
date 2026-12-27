@@ -1,13 +1,12 @@
 {
- "version": "0.1.8",
+ "version": "0.1.9",
  "shell": 1,
- "file": "game-0.1.8.pack",
- "size": 6599896,
- "sha256": "7d869d35a66b245f81ade189f9a191df4bdcdec807ecc6512de25f589723afbb",
+ "file": "game-0.1.9.pack",
+ "size": 6600208,
+ "sha256": "3457f20dc50105fa6d3631cb60901a2a9e893eddbde2e58278c8ddd449e494a2",
  "notes": [
-  "Finish online matches before installing. Everyone needs this update to play together.",
-  "New landing options, pin placements and a terraced green. Select a hole map for a route tip.",
-  "Open Records and choose a course to play the holes left on your birdie card.",
-  "Track your career rival on the leaderboard and compare your season results."
+  "Every swing is now first person. Hold the mouse button to look down at the ball.",
+  "Full swings use three times the previous default mouse travel. Putts use twice as much. Set your own distance in Settings under Swing, Measure it.",
+  "Each club has its own arc and finish, with a steady view at contact and a more natural turn to watch the ball."
  ]
 }
