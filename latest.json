@@ -1,15 +1,12 @@
 {
- "version": "0.1.14",
+ "version": "0.1.15",
  "shell": 1,
- "file": "game-0.1.14.pack",
- "size": 7237875,
- "sha256": "d37fa54c1c08fb0a974dd5d9e90d53ae9901813c23a3fc4a1c3450aa84777b9b",
+ "file": "game-0.1.15.pack",
+ "size": 7240357,
+ "sha256": "17dd967e19d93ae678885a2b5ba932c9212244926e7becd195137468f28780c3",
  "notes": [
-  "The ball bounces, checks and rolls more like a real one, and you can add spin by dragging the spot on the ball.",
-  "New aiming: an arc shows height, a gold ring and a close-up show the landing, and the same putting pull always rolls the same distance.",
-  "First person only, one shot at a time, with your friends in sight and new celebrations.",
-  "Real recorded strikes: pure sounds pure, and fat sounds fat.",
-  "Reworked holes and greens on all four courses, and clubs that really differ.",
-  "Everyone in a match needs this version."
+  "A third-person swing, walk and cart camera. Refined contact and impact sounds for every club.",
+  "Use R and F for backspin or roll, Q and E for curve, and [ and ] to adjust loft. Double-click the ball to reset.",
+  "Faster carts! Steer and tap Shift to drift. Everyone in an online match needs this update."
  ]
 }
