@@ -1,12 +1,11 @@
 {
- "version": "0.1.12",
+ "version": "0.1.13",
  "shell": 1,
- "file": "game-0.1.12.pack",
- "size": 6603323,
- "sha256": "c67dacd176df11c5b9d4499fcbb12885985ca28c14bae339ec8eb971b8649c41",
+ "file": "game-0.1.13.pack",
+ "size": 6603514,
+ "sha256": "5bafe83bc80495f5acc7914a7fa9e924e3ccc9ac98c030c39d7995a83501e9f9",
  "notes": [
-  "Direct play now checks both directions and recovers from a failed connection.",
-  "Fixed a graphics error when switching practice modes quickly.",
-  "Real strike recordings now have more body on clean hits, distinct club tones and a better timed swing sound."
+  "Stalled match updates can now reach your friends through the relay while Direct recovers.",
+  "Connection checks identify friends using the relay and warn when direct play has no backup."
  ]
 }
