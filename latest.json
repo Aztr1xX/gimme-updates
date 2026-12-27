@@ -1,14 +1,14 @@
 {
- "version": "0.1.10",
+ "version": "0.1.11",
  "shell": 1,
- "file": "game-0.1.10.pack",
- "size": 6601622,
- "sha256": "e237d8693bfd33c261003e5fb1eaea551f5406bfc55f09aa06ee86ac0c5da419",
+ "file": "game-0.1.11.pack",
+ "size": 6602236,
+ "sha256": "1ac9eb9da7e4e6498485ba49e5938314c6263d0ad822931cd92fc556393c80d6",
  "notes": [
-  "High-polling mice keep the full backswing. Swing sounds follow the strength of the pull.",
-  "Practice lies now match the tee, impact effects and sound. Other golfers use their selected clubs and vary their swings.",
-  "Large text fits short windows better. Clearer shot tips, tap-in distances and assisted controls.",
-  "Separate tournament scores for players with the same name. Same Help carries over when you return to the room.",
-  "Less repeated drawing, audio work and ball simulation."
+  "Fringe putts account for faster greens. The power mark, audio cue and controller pulse agree.",
+  "If a bunker lip blocks a full swing, the game checks a higher partial shot and alternative lines.",
+  "Full-power click timing survives slow frames. Losing focus cancels an uncommitted backswing.",
+  "Chips and bunker shots have their own feedback. Each short-game drill keeps separate results.",
+  "Better club clearance on slopes for other golfers and less graphics work while aiming."
  ]
 }
