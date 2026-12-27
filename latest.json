@@ -1,12 +1,14 @@
 {
- "version": "0.1.9",
+ "version": "0.1.10",
  "shell": 1,
- "file": "game-0.1.9.pack",
- "size": 6600208,
- "sha256": "3457f20dc50105fa6d3631cb60901a2a9e893eddbde2e58278c8ddd449e494a2",
+ "file": "game-0.1.10.pack",
+ "size": 6601622,
+ "sha256": "e237d8693bfd33c261003e5fb1eaea551f5406bfc55f09aa06ee86ac0c5da419",
  "notes": [
-  "Every swing is now first person. Hold the mouse button to look down at the ball.",
-  "Full swings use three times the previous default mouse travel. Putts use twice as much. Set your own distance in Settings under Swing, Measure it.",
-  "Each club has its own arc and finish, with a steady view at contact and a more natural turn to watch the ball."
+  "High-polling mice keep the full backswing. Swing sounds follow the strength of the pull.",
+  "Practice lies now match the tee, impact effects and sound. Other golfers use their selected clubs and vary their swings.",
+  "Large text fits short windows better. Clearer shot tips, tap-in distances and assisted controls.",
+  "Separate tournament scores for players with the same name. Same Help carries over when you return to the room.",
+  "Less repeated drawing, audio work and ball simulation."
  ]
 }
