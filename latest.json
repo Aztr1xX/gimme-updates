@@ -1,14 +1,12 @@
 {
- "version": "0.1.11",
+ "version": "0.1.12",
  "shell": 1,
- "file": "game-0.1.11.pack",
- "size": 6602236,
- "sha256": "1ac9eb9da7e4e6498485ba49e5938314c6263d0ad822931cd92fc556393c80d6",
+ "file": "game-0.1.12.pack",
+ "size": 6603323,
+ "sha256": "c67dacd176df11c5b9d4499fcbb12885985ca28c14bae339ec8eb971b8649c41",
  "notes": [
-  "Fringe putts account for faster greens. The power mark, audio cue and controller pulse agree.",
-  "If a bunker lip blocks a full swing, the game checks a higher partial shot and alternative lines.",
-  "Full-power click timing survives slow frames. Losing focus cancels an uncommitted backswing.",
-  "Chips and bunker shots have their own feedback. Each short-game drill keeps separate results.",
-  "Better club clearance on slopes for other golfers and less graphics work while aiming."
+  "Direct play now checks both directions and recovers from a failed connection.",
+  "Fixed a graphics error when switching practice modes quickly.",
+  "Real strike recordings now have more body on clean hits, distinct club tones and a better timed swing sound."
  ]
 }
