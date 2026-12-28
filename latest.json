@@ -1,12 +1,12 @@
 {
- "version": "0.1.15",
+ "version": "0.1.16",
  "shell": 1,
- "file": "game-0.1.15.pack",
- "size": 7240357,
- "sha256": "17dd967e19d93ae678885a2b5ba932c9212244926e7becd195137468f28780c3",
+ "file": "game-0.1.16.pack",
+ "size": 7242807,
+ "sha256": "feebe050e1bf5d1b83c739380aca293af51288e4c2513939bd9e8d7bb385c500",
  "notes": [
-  "A third-person swing, walk and cart camera. Refined contact and impact sounds for every club.",
-  "Use R and F for backspin or roll, Q and E for curve, and [ and ] to adjust loft. Double-click the ball to reset.",
-  "Faster carts! Steer and tap Shift to drift. Everyone in an online match needs this update."
+  "Roam during other shots. Tab to watch, move to return, Space to play near your ball.",
+  "First-person putting. Hold C or LT to read the green from behind the ball.",
+  "Crisper driver and iron strikes, flying turf, pitch marks, a new running stride and faster carts."
  ]
 }
