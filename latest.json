@@ -1,12 +1,14 @@
 {
- "version": "0.1.17",
+ "version": "0.1.18",
  "shell": 1,
- "file": "game-0.1.17.pack",
- "size": 7243145,
- "sha256": "e89af9c8d03a29e4d282d0d027fe98e49a272d27707033ad946ab27ea7132326",
+ "file": "game-0.1.18.pack",
+ "size": 7243713,
+ "sha256": "548d266488fb0cd2542ae4f176f9aa9290e9e8aa35e5cd651c4bfa7d2fb2e9c8",
  "notes": [
-  "Golfers face their running direction, plant their feet and duck into carts. Footsteps follow the stride.",
-  "Replays use the right club, tee height, turf and spin. Scrub back to see the same ball rotation.",
-  "Steadier cart jumps and club trails, improved steering poses and a flag that moves with the pin."
+  "Four golfers now have separate waiting spots at the tee.",
+  "Friends see the correct stance and swing strength, including in saved highlights.",
+  "Stay with a watched golfer through their celebration.",
+  "Called carts look for a clear route past parked carts.",
+  "Keep the ball clear as the camera turns."
  ]
 }
