@@ -1,12 +1,10 @@
 {
- "version": "0.1.20",
+ "version": "0.1.21",
  "shell": 1,
- "file": "game-0.1.20.pack",
- "size": 7244334,
- "sha256": "38bf0ef08dc0fbd4f83f396dc7299ea3a5405ac8a68b549b402f44b27afb3470",
+ "file": "game-0.1.21.pack",
+ "size": 7244832,
+ "sha256": "3368fcd62e1c798a2fcbea262bf8205f3fbbf373bfe542d0b012cf854e1b3614",
  "notes": [
-  "Wider backswings, a hip-led downswing and a stronger finish.",
-  "Golfers lower the club clear of the body and keep their arms at a fixed length in third person.",
-  "Improved club clearance when walking and reacting."
+  "Full swings finish over the far shoulder, with a smoother return to rest."
  ]
 }
