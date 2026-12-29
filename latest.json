@@ -1,10 +1,10 @@
 {
- "version": "0.1.21",
+ "version": "0.1.22",
  "shell": 1,
- "file": "game-0.1.21.pack",
- "size": 7244832,
- "sha256": "3368fcd62e1c798a2fcbea262bf8205f3fbbf373bfe542d0b012cf854e1b3614",
+ "file": "game-0.1.22.pack",
+ "size": 7245758,
+ "sha256": "30c13548b24a112fd092794664e24ac403d33ce377cd698a290463f6746d8283",
  "notes": [
-  "Full swings finish over the far shoulder, with a smoother return to rest."
+  "Updated low-poly golfer with a flexible waist, continuous elbows and knees, and open-handed greetings."
  ]
 }
