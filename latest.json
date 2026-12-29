@@ -1,10 +1,11 @@
 {
- "version": "0.1.23",
+ "version": "0.1.24",
  "shell": 1,
- "file": "game-0.1.23.pack",
- "size": 7246036,
- "sha256": "1c991d595dd117af5d05b1fe7e25447491d6d630c3101db3712d85bee814ab2e",
+ "file": "game-0.1.24.pack",
+ "size": 7251350,
+ "sha256": "fead017fb1b33630ff1fbffe4d7793dec6d6e925de149a5bd71c5cf42b1e6bbc",
  "notes": [
-  "Smoother golfer reactions and better club clearance when standing, clapping and high-fiving."
+  "Five new club sets and group-specific tuning.",
+  "Compare measured flights, carry gaps and misses in Clubs. Try any iron or wedge on the range."
  ]
 }
