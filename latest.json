@@ -1,14 +1,13 @@
 {
- "version": "0.1.18",
+ "version": "0.1.19",
  "shell": 1,
- "file": "game-0.1.18.pack",
- "size": 7243713,
- "sha256": "548d266488fb0cd2542ae4f176f9aa9290e9e8aa35e5cd651c4bfa7d2fb2e9c8",
+ "file": "game-0.1.19.pack",
+ "size": 7243516,
+ "sha256": "474016b69af8165b6cdc176b5946aed8648b5ad3e71edabc4a60e685f535a01d",
  "notes": [
-  "Four golfers now have separate waiting spots at the tee.",
-  "Friends see the correct stance and swing strength, including in saved highlights.",
-  "Stay with a watched golfer through their celebration.",
-  "Called carts look for a clear route past parked carts.",
-  "Keep the ball clear as the camera turns."
+  "Short chips use a compact swing and quieter feet. Putts follow a pendulum arc.",
+  "Walking and running keep the ankles connected through each stride.",
+  "Stationary golfers wave for Thanks! and Good game! in quick chat.",
+  "More grounded celebrations and reactions."
  ]
 }
