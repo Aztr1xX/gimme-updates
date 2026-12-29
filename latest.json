@@ -1,13 +1,12 @@
 {
- "version": "0.1.19",
+ "version": "0.1.20",
  "shell": 1,
- "file": "game-0.1.19.pack",
- "size": 7243516,
- "sha256": "474016b69af8165b6cdc176b5946aed8648b5ad3e71edabc4a60e685f535a01d",
+ "file": "game-0.1.20.pack",
+ "size": 7244334,
+ "sha256": "38bf0ef08dc0fbd4f83f396dc7299ea3a5405ac8a68b549b402f44b27afb3470",
  "notes": [
-  "Short chips use a compact swing and quieter feet. Putts follow a pendulum arc.",
-  "Walking and running keep the ankles connected through each stride.",
-  "Stationary golfers wave for Thanks! and Good game! in quick chat.",
-  "More grounded celebrations and reactions."
+  "Wider backswings, a hip-led downswing and a stronger finish.",
+  "Golfers lower the club clear of the body and keep their arms at a fixed length in third person.",
+  "Improved club clearance when walking and reacting."
  ]
 }
